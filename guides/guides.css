@@ -1,0 +1,33 @@
+@font-face{font-family:Fraunces;src:url(../fonts/fraunces-roman.woff2) format("woff2");font-weight:400 700;font-display:swap}
+@font-face{font-family:"DM Sans";src:url(../fonts/dmsans.woff2) format("woff2");font-weight:400 700;font-display:swap}
+:root{--bg:#f6f1ea;--surface:#ebe2d6;--text:#1f3a34;--text-2:#506259;--accent:#2f6b5a;--petal:#e8a3ae;--hair:#1f3a3424;color-scheme:light dark}
+@media (prefers-color-scheme:dark){:root{--bg:#0f1f1c;--surface:#18302b;--text:#eef3ef;--text-2:#b4c4bb;--accent:#7cc4a8;--hair:#ffffff24}}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--text);font:17px/1.65 "DM Sans",system-ui,-apple-system,"SF Arabic","Geeza Pro",sans-serif}
+[lang=ar] body{font-family:system-ui,-apple-system,"SF Arabic","Geeza Pro","Noto Naskh Arabic",sans-serif;line-height:1.85}
+a{color:var(--accent)}
+.wrap{max-width:760px;margin:0 auto;padding:28px 22px 80px}
+.top{display:flex;justify-content:space-between;align-items:center;gap:12px;font-size:15px}
+.brand{font-family:Fraunces,serif;font-size:22px;text-decoration:none;color:var(--text);font-weight:600}
+h1{font-family:Fraunces,Georgia,serif;font-weight:600;font-size:clamp(2rem,1.5rem + 2.4vw,3rem);line-height:1.12;margin:34px 0 14px;letter-spacing:-.01em}
+[lang=ar] h1,[lang=ar] h2{font-family:inherit;letter-spacing:0}
+h2{font-family:Fraunces,Georgia,serif;font-weight:600;font-size:1.5rem;margin:42px 0 10px}
+.lead{font-size:1.15rem;color:var(--text)}
+.answer{background:var(--surface);border-radius:22px;padding:18px 20px;margin:18px 0}
+table{width:100%;border-collapse:collapse;margin:10px 0;font-size:16px}
+th,td{text-align:start;padding:10px 8px;border-bottom:1px solid var(--hair)}
+th{color:var(--text-2);font-weight:600}
+#calc{background:var(--surface);border-radius:26px;padding:20px;margin:22px 0;display:grid;gap:12px;grid-template-columns:1fr 1fr}
+#calc label{display:grid;gap:4px;font-size:14px;color:var(--text-2);font-weight:600}
+#calc .full{grid-column:1/-1}
+#calc input,#calc select{font:inherit;font-size:17px;color:var(--text);background:var(--bg);border:1px solid var(--hair);border-radius:14px;padding:11px 12px;width:100%}
+#calc-out{grid-column:1/-1;border-top:1px solid var(--hair);padding-top:12px}
+.calc-big{font-size:1.15rem;margin:0}.calc-big strong{font-family:Fraunces,serif;font-size:2.6rem;color:var(--accent)}
+.calc-line{margin:4px 0;color:var(--text-2)}.calc-hint{font-size:14px;color:var(--text-2);margin:6px 0 0}
+.cta{display:flex;gap:16px;align-items:center;background:var(--accent);color:#fff;border-radius:26px;padding:20px 22px;margin:36px 0;text-decoration:none}
+.cta strong{display:block;font-size:1.1rem}.cta span{opacity:.9;font-size:15px}
+.cta img{width:56px;height:56px;border-radius:14px;flex:none}
+details{border-bottom:1px solid var(--hair);padding:12px 0}summary{cursor:pointer;font-weight:600}
+.sources{font-size:14px;color:var(--text-2)}.note{font-size:14px;color:var(--text-2)}
+footer{margin-top:50px;font-size:14px;color:var(--text-2);display:flex;flex-wrap:wrap;gap:16px}
+#calc [hidden]{display:none}
