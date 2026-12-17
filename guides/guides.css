@@ -31,3 +31,4 @@ details{border-bottom:1px solid var(--hair);padding:12px 0}summary{cursor:pointe
 .sources{font-size:14px;color:var(--text-2)}.note{font-size:14px;color:var(--text-2)}
 footer{margin-top:50px;font-size:14px;color:var(--text-2);display:flex;flex-wrap:wrap;gap:16px}
 #calc [hidden]{display:none}
+.guide-list{list-style:none;padding:0;margin:20px 0;display:grid;gap:12px}.guide-list a{display:block;background:var(--surface);border-radius:20px;padding:16px 18px;text-decoration:none;color:var(--text)}.guide-list span{color:var(--text-2);font-size:15px}
